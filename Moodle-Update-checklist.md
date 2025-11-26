@@ -1,5 +1,3 @@
-### How to update a Learnweb plugin:
-
 Moodle updates it's core every half year and all Learnweb plugins have the goal to support it. Updating our plugins is a and very important process and should be done carefully. As the steps are quite repetitive for every update, this checklist helps you adapting plugins and releasing a qualitative new version of a plugin.
 
 ---
