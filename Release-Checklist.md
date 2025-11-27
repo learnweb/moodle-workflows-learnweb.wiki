@@ -10,7 +10,11 @@ Every release follow the same steps. Follow the checklist below when releasing a
 
 ### Checklist:
 
-1.
-2.
-3.
+1. Write the changes since the last Release (from pull request, etc.) in the `CHANGES.md`. You don't have to write every change, but the most relevant ones for administrators and users (e.g. bugfixes, new features, UI changes).
+2. Update your `version.php`:
+    - `$plugin->version` => if a major release: `xxxxxxxx00` (x ist the current date). On minor releases only increment the last 2 digits
+    - `$plugin->requires` => the version number of the minimum moodle version the plugin supports
+    - `$plugin->supported` => array of version the plugins support `[from, until]`
+    - `$plugin->release` => the new release number `vX.X-rX`
+3. After merging the update pull request to main, create a `tag` with the release number. This tag is important as it sets the release commit.
 
