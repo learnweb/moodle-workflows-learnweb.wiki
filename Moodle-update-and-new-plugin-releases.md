@@ -2,8 +2,6 @@
 
 Moodle updates it's core every half year and all Learnweb plugins have the goal to support it. Updating our plugins is a and very important process and should be done carefully. As the steps are quite repetitive for every update, this checklist helps you adapting plugins and releasing a qualitative new version of a plugin.
 
----
-
 ### Moodle Update Checklist:
 
 1. Read the [release notes](https://moodledev.io/general/releases) and developer updates for the new moodle version. Are there deprecated classes/functions that the plugins uses? Did the structure of core classes change that could effect my code? Check these changes and adapt your code if needed. This is the most important step! Take it very serious, as otherwise errors will occur and your plugin can not support the new version!!!
@@ -18,6 +16,7 @@ Moodle updates it's core every half year and all Learnweb plugins have the goal 
 
 Now your plugins is almost good to go. Now you can start the [release](https://github.com/learnweb/moodle-workflows-learnweb/wiki/Release-Checklist) process.
 
+---
 
 ## New Releases
 
@@ -29,9 +28,7 @@ For learnweb plugins we have the following rule for releases:
 
 Every release follow the same steps. Follow the checklist below when releasing a new version.
 
---- 
-
-### Checklist:
+### Release Checklist:
 
 1. Write the changes since the last Release (from pull request, etc.) in the `CHANGES.md`. You don't have to write every change, but the most relevant ones for administrators and users (e.g. bugfixes, new features, UI changes).
 2. Update your `version.php`:
