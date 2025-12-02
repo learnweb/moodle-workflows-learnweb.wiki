@@ -14,7 +14,7 @@ Moodle updates it's core every half year and all Learnweb plugins have the goal 
 
 3. If you have the `local/codechecker` plugins installed (which you should!), update it to the newest version and let it run. Adapt your code to the newest code.
 
-Now your plugins is almost good to go. Now you can start the [release](https://github.com/learnweb/moodle-workflows-learnweb/wiki/Release-Checklist) process.
+Now your plugins is almost good to go. Now you can start the release process below.
 
 ---
 
