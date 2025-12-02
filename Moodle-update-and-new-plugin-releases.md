@@ -1,3 +1,5 @@
+## Adapting to new Moodle versions
+
 Moodle updates it's core every half year and all Learnweb plugins have the goal to support it. Updating our plugins is a and very important process and should be done carefully. As the steps are quite repetitive for every update, this checklist helps you adapting plugins and releasing a qualitative new version of a plugin.
 
 ---
@@ -14,4 +16,28 @@ Moodle updates it's core every half year and all Learnweb plugins have the goal 
 
 3. If you have the `local/codechecker` plugins installed (which you should!), update it to the newest version and let it run. Adapt your code to the newest code.
 
-Now your plugins is almost good to go. Now you can start the [release](https://github.com/learnweb/moodle-workflows-learnweb/wiki/Release-Checklist) process.  
+Now your plugins is almost good to go. Now you can start the [release](https://github.com/learnweb/moodle-workflows-learnweb/wiki/Release-Checklist) process.
+
+
+## New Releases
+
+Wether you adapted your code to a new Moodle version or your plugin had many new features/changes, with releases a plugin declares a new stable version of itself. 
+
+For learnweb plugins we have the following rule for releases:
+ - Major releases always orientate on the newest Moodle version it supports (e.g. for Moodle 5.1 the release tag is v5.1-r1). Theses are the releases that adapt the plugin to the new Moodle version.
+ - Minor releases that happen between major releases increase the release number of the major release (e.g. v5.1-r2, v5.1-r3...). Use minor releases for important bugfixes or features that can not wait for the next mejor release.
+
+Every release follow the same steps. Follow the checklist below when releasing a new version.
+
+--- 
+
+### Checklist:
+
+1. Write the changes since the last Release (from pull request, etc.) in the `CHANGES.md`. You don't have to write every change, but the most relevant ones for administrators and users (e.g. bugfixes, new features, UI changes).
+2. Update your `version.php`:
+    - `$plugin->version` => if a major release: `xxxxxxxx00` (x ist the current date). On minor releases only increment the last 2 digits
+    - `$plugin->requires` => the version number of the minimum moodle version the plugin supports
+    - `$plugin->supported` => array of versions the plugins support `[from, until]`
+    - `$plugin->release` => the new release number `vX.X-rX`
+3. After merging the update pull request to main, create a `tag` with the release number. This tag is important as it sets the release commit.
+
