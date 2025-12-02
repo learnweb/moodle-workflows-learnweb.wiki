@@ -18,7 +18,7 @@ Now your plugins is almost good to go. Now you can start the release process bel
 
 ---
 
-## New Releases
+## Releasing a new plugin version
 
 Wether you adapted your code to a new Moodle version or your plugin had many new features/changes, with releases a plugin declares a new stable version of itself. 
 
