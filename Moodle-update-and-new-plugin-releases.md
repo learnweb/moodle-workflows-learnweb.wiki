@@ -2,7 +2,7 @@ Moodle updates it's core every half year and all Learnweb plugins have the goal 
 
 ---
 
-### Checklist:
+### Moodle Update Checklist:
 
 1. Read the [release notes](https://moodledev.io/general/releases) and developer updates for the new moodle version. Are there deprecated classes/functions that the plugins uses? Did the structure of core classes change that could effect my code? Check these changes and adapt your code if needed. This is the most important step! Take it very serious, as otherwise errors will occur and your plugin can not support the new version!!!
 
